@@ -151,14 +151,62 @@
     </section>
 
     <section class="section soft-section" id="evidence">
-      <div class="section-heading"><p class="eyebrow">08 / SUPPORTING EVIDENCE & REFERENCES</p><h2>Evidence behind<br><span>my learning journey.</span></h2><p class="section-sub">Replace the evidence placeholders with your own screenshots, links and documents before submitting.</p></div>
-      <div class="evidence-grid">
-        <div class="evidence-card"><span class="evidence-number">E01</span><h3>Academic background</h3><p>Add a screenshot of your student profile, relevant course or academic project.</p><span class="placeholder">ADD YOUR IMAGE / FILE</span></div>
-        <div class="evidence-card"><span class="evidence-number">E02</span><h3>Software projects</h3><p>Add screenshots of your Flutter, Firebase, PHP or MySQL projects.</p><span class="placeholder">ADD PROJECT SCREENSHOTS</span></div>
-        <div class="evidence-card"><span class="evidence-number">E03</span><h3>Career advertisement</h3><p>Add a real Secure Software Developer or related job advertisement, including its requirements.</p><span class="placeholder">ADD JOB AD SCREENSHOT</span></div>
-        <div class="evidence-card"><span class="evidence-number">E04</span><h3>Security learning</h3><p>Add OWASP learning evidence, NIST SSDF notes or Firebase Security Rules learning materials.</p><span class="placeholder">ADD LEARNING EVIDENCE</span></div>
-        <div class="evidence-card"><span class="evidence-number">E05</span><h3>Professional development</h3><p>Add your CV, GitHub profile, course certificates or training evidence when available.</p><span class="placeholder">ADD CV / CERTIFICATES</span></div>
+      <div class="section-heading">
+        <p class="eyebrow">08 / PROJECT EVIDENCE & REFERENCES</p>
+        <h2>Evidence behind<br><span>my learning journey.</span></h2>
+        <p class="section-sub">Selected academic software development projects completed during previous semesters.</p>
       </div>
+
+      <div class="evidence-grid">
+        <div class="evidence-card project-card">
+          <span class="evidence-number">P01</span>
+          <h3>Food Waste Donation App</h3>
+          <p>A Flutter mobile application prototype designed for university food waste donation, featuring donor photo capture and an intuitive interface.</p>
+          <div class="tag-list"><span>Flutter</span><span>Dart</span><span>Mobile App</span></div>
+          <button class="button primary project-btn"
+            data-title="Food Waste Donation App"
+            data-img="images/food-waste.png"
+            data-desc="Built as a mobile application prototype for university food waste donation with donor photo upload functionality.">
+            View System <span>↗</span>
+          </button>
+        </div>
+
+        <div class="evidence-card project-card">
+          <span class="evidence-number">P02</span>
+          <h3>Danica Travel App</h3>
+          <p>A travel agency mobile app built with Flutter featuring a custom navigation drawer and responsive layouts showcasing local and international packages.</p>
+          <div class="tag-list"><span>Flutter</span><span>Responsive UI</span><span>Dart</span></div>
+          <button class="button primary project-btn"
+            data-title="Danica Travel App"
+            data-img="images/danica-travel.png"
+            data-desc="A Flutter travel agency app showcasing Pulau Pangkor, Pulau Tioman, Turkey, and Switzerland packages using responsive MediaQuery layouts.">
+            View System <span>↗</span>
+          </button>
+        </div>
+
+        <div class="evidence-card project-card">
+          <span class="evidence-number">P03</span>
+          <h3>PetStay Boarding System</h3>
+          <p>A pet boarding reservation and payment management mobile application with tiered packages, booking detail popups, and receipt uploads.</p>
+          <div class="tag-list"><span>Flutter</span><span>Reservation</span><span>UI/UX</span></div>
+          <button class="button primary project-btn"
+            data-title="PetStay Boarding System"
+            data-img="images/petstay.png"
+            data-desc="Includes customer reservation forms, tiered package selection (Standard, Deluxe, Royal), gallery receipt uploads, and staff payment management screens.">
+            View System <span>↗</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="image-modal" id="imageModal" aria-hidden="true">
+        <div class="image-modal-content">
+          <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+          <h3 id="modalTitle">Project Title</h3>
+          <img id="modalImg" src="" alt="Project system screenshot">
+          <p id="modalDesc">Project description goes here.</p>
+        </div>
+      </div>
+
       <div class="references">
         <h3>References</h3>
         <ol>
